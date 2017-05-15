@@ -1,4 +1,4 @@
-[[Home]]
-[[Methods]]
-  * [[Quantile mapping]]
-  * [[Linear regression]]
+* [[Home]]
+* [[Methods]]
+  - [[Quantile mapping]]
+  - [[Linear regression]]
