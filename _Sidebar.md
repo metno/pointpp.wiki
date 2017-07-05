@@ -1,4 +1,5 @@
-* [[Home]]
+* [[Introduction|Home]]
+* [[Basic usage]]
 * [[Methods]]
   - [[Quantile mapping]]
   - [[Linear regression]]
