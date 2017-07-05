@@ -1,0 +1,16 @@
+Welcome to the pointpp wiki!
+
+
+Location dependent
+------------------
+
+.. code-block:: bash
+
+   pointpp raw.nc -m <method> -loc
+
+Leadtime dependent
+------------------
+
+.. code-block:: bash
+
+   pointpp raw.nc -m <method> -lt
