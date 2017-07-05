@@ -1,3 +1,8 @@
+Pointpp is a command-line tool that uses a Verif NetCDF file as input.
+
+.. code-block:: bash
+
+   pointpp raw.nc -m <method> [options] -o <output.nc>
 
 
 Location dependent
