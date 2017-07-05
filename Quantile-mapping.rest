@@ -1,0 +1,6 @@
+Quantile mapping can be used as follows:
+
+.. code-block:: bash
+
+   pointpp raw.nc -m qq -o qq.nc
+   
